@@ -17,10 +17,14 @@ ________________________________________
 🤝 Problem Statement
 ________________________________________
 Teha filmi tutvustav veebileht, tak21 juhendamisel ja ta23/tak23 tegevusel.
+
 📈 Success Metrics
 ________________________________________
 •	Kolmapäeval Figma koostamine ja tööjaotus
 •	Neljapäeval kirjutame koodi
+saime valmis nii figma kui html ja css mobiilse ja veebi vaate
+Reedel kontrollisime lehed yle ja korrastasime.
+
 💁🏼‍♀️ In Scope
 ________________________________________
 •	figma
@@ -30,8 +34,4 @@ ________________________________________
 •	mobile
 •	
 🙅🏼‍♂️ Out of Scope
-________________________________________
-•	Lorem ipsum dolor sit amet, consectetur adipiscing elit.
-•	Lorem ipsum dolor sit amet, consectetur adipiscing elit.
-•	Lorem ipsum dolor sit amet, consectetur adipiscing elit.
-•	Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+
